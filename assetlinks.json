@@ -1,0 +1,1 @@
+[{      "relation": ["delegate_permission/common.handle_all_urls"],      "target": {        "namespace": "android_app",        "package_name": "io.github.xdonda.twa",        "sha256_cert_fingerprints": ["FF:81:03:F3:BF:CA:BB:02:4A:41:3E:C6:C6:3A:77:AF:4A:EB:E2:3B:1C:2F:73:CE:10:EC:EB:96:B1:39:3A:CB"]      }    }]
