@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Ubunye Management Systems",
+  "short_name": "Ubunye",
+  "description": "Management system for Ubunye Fitness Youth Program NPC: athlete records, training attendance, performance tracking, events and operations.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#16244f",
+  "lang": "en-ZA",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
